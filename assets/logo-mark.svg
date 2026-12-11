@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 327" role="img" aria-label="Studio CH &amp; Design">
+  <title>Studio CH &amp; Design</title>
+  <!-- Emblema CH recreado en vector a partir del logo del cliente. Cada polígono tiene id para animarlo por separado. -->
+  <g id="chev1">
+    <polygon id="c1-top" fill="#40BDAF" points="100,0 174,0 82,164 0,164"/>
+    <polygon id="c1-bot" fill="#2F8679" points="0,164 82,164 174,327 100,327"/>
+    <polygon id="c1-a" fill="#2F8679" points="194,0 267,0 247,55 159,55"/>
+    <polygon id="c1-b" fill="#9B5719" points="287,0 319,0 286,55 254,55"/>
+    <polygon id="c1-c" fill="#40BDAF" points="159,271 234,271 268,327 193,327"/>
+    <polygon id="c1-d" fill="#F28A18" points="252,271 292,271 320,327 280,327"/>
+  </g>
+  <g id="chev2">
+    <polygon id="c2-top" fill="#F28A18" points="385,0 460,0 368,164 287,164"/>
+    <polygon id="c2-bot" fill="#9B5719" points="287,164 368,164 460,327 385,327"/>
+    <polygon id="c2-par" fill="#F28A18" points="392,164 492,164 584,327 484,327"/>
+  </g>
+  <g id="chev3">
+    <polygon id="c3-top" fill="#40BDAF" points="610,0 687,0 595,164 514,164"/>
+    <polygon id="c3-bot" fill="#2F8679" points="514,164 595,164 687,327 612,327"/>
+  </g>
+</svg>

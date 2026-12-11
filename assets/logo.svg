@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 327" role="img" aria-label="Studio CH &amp; Design">
+  <title>Studio CH &amp; Design</title>
+  <!-- Logo completo recreado en vector (emblema + bloque carbón con texto). Si se usa como <img>, el texto usa fuente de respaldo; para fidelidad total, incrustar inline con la fuente Comfortaa cargada. -->
+  <g id="emblema">
+    <polygon fill="#40BDAF" points="100,0 174,0 82,164 0,164"/>
+    <polygon fill="#2F8679" points="0,164 82,164 174,327 100,327"/>
+    <polygon fill="#2F8679" points="194,0 267,0 247,55 159,55"/>
+    <polygon fill="#9B5719" points="287,0 319,0 286,55 254,55"/>
+    <polygon fill="#40BDAF" points="159,271 234,271 268,327 193,327"/>
+    <polygon fill="#F28A18" points="252,271 292,271 320,327 280,327"/>
+    <polygon fill="#F28A18" points="385,0 460,0 368,164 287,164"/>
+    <polygon fill="#9B5719" points="287,164 368,164 460,327 385,327"/>
+    <polygon fill="#F28A18" points="392,164 492,164 584,327 484,327"/>
+    <polygon fill="#40BDAF" points="610,0 687,0 595,164 514,164"/>
+    <polygon fill="#2F8679" points="514,164 595,164 687,327 612,327"/>
+  </g>
+  <polygon id="bloque" fill="#2A2C2B" points="727,0 1180,0 1180,327 727,327 822,164"/>
+  <g font-family="'Comfortaa','Quicksand','Nunito',sans-serif">
+    <text x="892" y="102" font-size="92" font-weight="300" fill="#F28A18" textLength="252" lengthAdjust="spacingAndGlyphs">studio</text>
+    <text x="892" y="166" font-size="64" font-weight="300" fill="#0F1110">&amp;</text>
+    <text x="964" y="160" font-size="66" font-weight="700" fill="#2F8679" textLength="180" lengthAdjust="spacingAndGlyphs">Design</text>
+  </g>
+</svg>
