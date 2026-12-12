@@ -565,6 +565,9 @@ section{ position:relative; }
 .foot nav a{ font:500 .78rem var(--f-m); letter-spacing:.14em; text-transform:uppercase; text-decoration:none; opacity:.85; }
 .foot nav a:hover{ color:var(--naranja); opacity:1; }
 .foot-row p{ opacity:.7; }
+.foot-ally{ margin-top:40px; padding-top:28px; border-top:1px solid var(--linea-osc); display:flex; align-items:center; flex-wrap:wrap; gap:14px 22px; }
+.foot-ally .mono{ opacity:.7; }
+.foot-ally img{ width:124px; height:auto; background:var(--blanco); padding:8px 11px; }
 .copy{ margin-top:34px; opacity:.5; }
 @media (min-width:900px){ .foot-row{ grid-template-columns:auto 1fr auto; gap:60px; } .foot nav{ justify-content:center; } }
 
